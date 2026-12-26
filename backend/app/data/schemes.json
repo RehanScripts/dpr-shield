@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-26",
+  "note": "Screening data, checked against the linked public sources on the date above. Confirm against current guidelines before relying on a match.",
+  "schemes": [
+    {"id":"pm-devine-2","name":"PM-DevINE 2.0","ministry":"Ministry of Development of North Eastern Region","regions":"NE",
+     "sectors":["roads","water","health","education","power","tourism","agriculture","sports","telecom","irrigation","industry","aviation"],
+     "min_cr":20,"max_cr":500,"funding":"100% central",
+     "period":"2026-27 to 2030-31",
+     "summary":"Merges PM-DevINE, NESIDS (Roads) and NESIDS-OTRI. Approved by the Union Cabinet on 9 December 2026.",
+     "caveat":"The Rs 20 crore minimum and Rs 500 crore maximum come from the earlier PM-DevINE guidelines. The 2.0 limits were not found.",
+     "sources":["https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347422","https://www.mdoner.gov.in/static/uploads/2025/08/212e32ea106573011bcd53896fd42ced.pdf"]},
+    {"id":"sonec","name":"Schemes of North Eastern Council","ministry":"Ministry of Development of North Eastern Region","regions":"NE",
+     "sectors":["agriculture","education","health","irrigation","tourism"],
+     "conditional":{"health":"Covers tertiary healthcare only","education":"Covers higher education only"},
+     "min_cr":10,"max_cr":null,"funding":"100% central",
+     "period":"2026-27 to 2030-31",
+     "summary":"Continues alongside PM-DevINE 2.0. Sectors include livelihoods, higher education, tertiary healthcare, irrigation and tourism.",
+     "caveat":"The Rs 10 crore minimum applies to the state normative and focused development components.",
+     "sources":["https://www.mdoner.gov.in/static/uploads/2025/08/5e8ce32a949099a03cb7a061e05fa772.pdf","https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2102675"]},
+    {"id":"pmgsy-4","name":"PMGSY-IV","ministry":"Ministry of Rural Development","regions":"ALL",
+     "sectors":["roads"],"min_cr":null,"max_cr":null,"keywords":["habitation","rural road","unconnected","village road"],
+     "funding":"90:10 in the North East, 60:40 in plain areas","period":"2024-25 to 2028-29",
+     "summary":"All-weather roads to unconnected habitations of 250 or more people in the North East and hill states (Census 2011), 500 or more in plain areas.",
+     "caveat":"Works are chosen from the approved Core Network, not from stand-alone DPRs.",
+     "sources":["https://pib.gov.in/PressReleasePage.aspx?PRID=2053894"]},
+    {"id":"jjm-2","name":"Jal Jeevan Mission 2.0","ministry":"Ministry of Jal Shakti","regions":"ALL",
+     "sectors":["water"],"min_cr":null,"max_cr":null,"keywords":["household tap","rural","village","panchayat","fhtc","habitation"],
+     "funding":"90:10 in the North East and Himalayan states, 50:50 in other states","period":"Extended to December 2028",
+     "summary":"Rural household tap connections. Extended and restructured by the Union Cabinet on 10 March 2026.",
+     "caveat":"Covers rural drinking water only.",
+     "sources":["https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2237548"]}
+  ]
+}
