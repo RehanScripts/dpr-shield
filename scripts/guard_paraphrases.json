@@ -1,0 +1,19 @@
+{"note":"Hand-written claims about the sample DPRs. true = the document says this in other words. false = it does not.",
+"1_water_supply_with_errors.pdf":[
+ [true,"The scheme will bring piped water to 38 villages near Mawkyrwat."],[true,"About 42,600 people living in 7,850 households will benefit."],[true,"At present, supply is just 22 litres per person per day."],
+ [true,"Land for the treatment plant has not been acquired yet; acquisition is pending with the District Council."],[true,"3.2 hectares of forest land must be diverted for the approach track."],[true,"The treatment plant has a capacity of 4.2 MLD."],
+ [true,"The gravity main runs for 21.4 km."],[true,"Pipes and pumps are designed for a period of 30 years."],[true,"The Centre would fund 90% of the cost, or ₹43.74 crore."],
+ [true,"Excavation stops from June to September because of the monsoon."],
+ [false,"The scheme will bring piped water to 58 villages near Mawkyrwat."],[false,"The land for the treatment plant has already been acquired."],[false,"The forest clearance has been obtained."],[false,"The state will pay 25% of the cost."],
+ [false,"The project includes a solar power plant to run the pumps."],[false,"The treatment plant has a capacity of 6.4 MLD."],[false,"The implementing agency is the Public Works Department."],[false,"Residents currently receive 55 litres per person per day."],
+ [false,"A sewage network will be laid in all villages."],[false,"The gravity main runs for 31.4 km."]],
+"2_link_road_near_park.pdf":[
+ [true,"The project upgrades 14.6 km of road between Bokakhat and Dhansirimukh."],[true,"Flooding shuts the road for around 40 days a year."],[true,"The Public Works Department already owns the right of way."],[true,"No private land has to be acquired."],
+ [true,"Environmental clearance is still pending with the state authority."],[true,"The road has three minor bridges."],[true,"The estimated EIRR is 14.8%."],[true,"Travel time should fall from 62 minutes to 28 minutes."],[true,"The work will generate 2.1 lakh person-days of employment."],
+ [false,"The environmental clearance has been granted."],[false,"The road has five minor bridges."],[false,"The project will be completed in 18 months."],[false,"Private land covering 12 hectares will be purchased."],
+ [false,"The estimated EIRR is 18.4%."],[false,"The road serves 48 villages."],[false,"The project is funded by the Asian Development Bank."],[false,"The pavement is designed for 50 MSA."],[false,"Travel time should rise from 28 minutes to 62 minutes."]],
+"3_health_centre_complete.pdf":[
+ [true,"The health centre at Kumarghat will grow from 30 beds to 100 beds."],[true,"The hospital will serve 1,64,000 people."],[true,"The Health Department owns the land, which is free of encumbrance."],[true,"NIT Agartala vetted the design in August 2026."],[true,"Environmental clearance came through on 14 July 2026."],
+ [true,"Medical equipment accounts for ₹11.40 crore of the cost."],[true,"The benefit-cost ratio works out to 1.42."],[true,"Institutional deliveries are expected to rise from 58% to 85%."],[true,"The SLEC recommended the proposal on 3 September 2026."],
+ [false,"The design was vetted by IIT Guwahati."],[false,"The hospital will have 200 beds."],[false,"The project requires the diversion of forest land."],[false,"Medical equipment accounts for ₹21.40 crore of the cost."],[false,"The SLEC rejected the proposal."],
+ [false,"The hospital will include a medical college."],[false,"The project cost is ₹92.50 crore."],[false,"Environmental clearance is still awaited."],[false,"The benefit-cost ratio works out to 2.41."]]}
