@@ -1,0 +1,10 @@
+.git
+.env
+.venv
+storage
+**/node_modules
+frontend/dist
+**/__pycache__
+.pytest_cache
+ragshield
+docs
