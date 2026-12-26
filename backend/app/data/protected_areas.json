@@ -1,0 +1,14 @@
+{
+  "note": "National parks of the eight North Eastern states. Each park is drawn as a circle of the same area around an approximate centre (Kaziranga is long, so it has two), so distances can be several kilometres out. Use for screening only, never as a boundary.",
+  "as_of": "2026-12-26",
+  "parks": [
+    ["Kaziranga","Assam",26.62,93.20,215],["Kaziranga","Assam",26.63,93.46,215],["Manas","Assam",26.70,91.00,500],["Nameri","Assam",26.93,92.88,200],["Orang","Assam",26.55,92.33,79],
+    ["Dibru-Saikhowa","Assam",27.67,95.38,340],["Raimona","Assam",26.65,90.05,422],["Dihing Patkai","Assam",27.30,95.55,234],
+    ["Namdapha","Arunachal Pradesh",27.50,96.45,1808],["Mouling","Arunachal Pradesh",28.58,94.87,483],
+    ["Keibul Lamjao","Manipur",24.50,93.82,40],["Shirui","Manipur",25.11,94.45,100],
+    ["Balpakram","Meghalaya",25.27,90.85,220],["Nokrek","Meghalaya",25.47,90.32,47],
+    ["Murlen","Mizoram",23.65,93.28,100],["Phawngpui","Mizoram",22.65,93.03,50],
+    ["Ntangki","Nagaland",25.58,93.50,202],["Khangchendzonga","Sikkim",27.70,88.25,1784],
+    ["Clouded Leopard","Tripura",23.67,91.32,5],["Bison (Rajbari)","Tripura",23.23,91.38,32]
+  ]
+}
